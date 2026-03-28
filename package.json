@@ -1,0 +1,11 @@
+{
+  "name": "gov-contracts-scanner",
+  "version": "1.0.0",
+  "description": "Government contract scanner for IT/software opportunities",
+  "main": "scanner.js",
+  "scripts": {
+    "scan": "node scanner.js | node format.js"
+  },
+  "keywords": ["government", "contracts", "procurement", "sam.gov", "grants", "IT"],
+  "license": "MIT"
+}
