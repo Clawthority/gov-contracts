@@ -26,6 +26,14 @@ Monitors CanadaBuys (canadabuys.canada.ca) for IT/software/data tenders that sma
 | TBIPS | Task-Based Informatics Professional Services | $100K-$10M |
 | SBIPS | Solutions-Based Informatics Professional Services | $500K-$50M |
 
+## Who It's For
+
+- **Solo developers & small IT firms** — Find TSPS/THS contracts sized for individual contributors and small teams.
+- **Government consultants** — Track which departments are buying what you sell, and at what price points.
+- **Subcontractors** — Identify prime contractors winning awards, then pitch yourself for subcontracting roles.
+- **Quebec & Ontario firms** — Provincial procurement via SEAO and Biddingo alongside federal tenders.
+- **Bilingual teams** — Federal contracts often require English and French — a competitive advantage for Canadian firms.
+
 ## Revenue Opportunities
 
 1. **Bid on TSPS/THS contracts** — Business analysts, developers, project managers

@@ -117,6 +117,11 @@ Government IT contracts range from $10K to $10M+. Small business set-asides mean
 | `scanner.js agencies` | List agencies with active IT spending |
 | `format.js` | Render JSONL output as readable terminal or Telegram messages |
 
+## Related Products
+
+- **[Scam Academy](../scam-academy)** — Learn to spot scams with interactive simulations
+- **[Scam Shield](../scam-shield)** — Check suspicious messages, links, and crypto addresses
+
 ## License
 
 MIT
